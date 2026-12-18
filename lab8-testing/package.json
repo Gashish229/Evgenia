@@ -1,0 +1,11 @@
+{
+  "name": "sleep-tracker-lab-root",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start-all.mjs",
+    "dev": "node start-all.mjs",
+    "api": "node mock-api/server.mjs",
+    "frontend": "npm --prefix frontend run dev"
+  }
+}

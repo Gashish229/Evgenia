@@ -1,0 +1,12 @@
+{
+  "name": "sleep-tracker-fullstack-root",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start-all.mjs",
+    "dev": "node start-all.mjs",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  }
+}
